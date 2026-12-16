@@ -1,0 +1,28 @@
+# Local environments & agent configs
+.conda/
+.venv/
+.agents/
+.aris/
+.claude/
+.cache/
+
+# Upstream repo (install via `pip install -e ./tabicl` or `pip install tabicl`)
+tabicl/
+
+# Large checkpoints, datasets & synthetic data caches (>100MB or regeneratable)
+experiments/checkpoints/
+experiments/packed_checkpoints/
+experiments/benchmarks/
+experiments/results/*_pool.pt
+
+# Compiled binaries & build artifacts
+*.so
+*.o
+*.dll
+*.dylib
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+catboost_info/
+wandb/
+.DS_Store

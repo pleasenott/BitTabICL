@@ -1,0 +1,48 @@
+{
+  "accuracy_check": {
+    "breast_cancer": {
+      "fp32_auc": 0.9992898567877856,
+      "packed_avx2_auc": 0.9975144987572494,
+      "fp32_ll": 0.04930298402905464,
+      "packed_avx2_ll": 0.12235266715288162
+    },
+    "digits": {
+      "fp32_auc": 0.9999693037287823,
+      "packed_avx2_auc": 0.9929001991855859,
+      "fp32_ll": 0.021120550110936165,
+      "packed_avx2_ll": 1.0523759126663208
+    }
+  },
+  "latency": [
+    {
+      "train_rows": 200,
+      "test_rows": 56,
+      "icl_fp32_ms": 147.49,
+      "icl_bit_avx2_ms": 130.93,
+      "icl_speedup": 1.13,
+      "full_fp32_ms": 342.2,
+      "full_bit_avx2_ms": 298.17,
+      "full_speedup": 1.15
+    },
+    {
+      "train_rows": 800,
+      "test_rows": 224,
+      "icl_fp32_ms": 519.79,
+      "icl_bit_avx2_ms": 491.06,
+      "icl_speedup": 1.06,
+      "full_fp32_ms": 1251.26,
+      "full_bit_avx2_ms": 1200.68,
+      "full_speedup": 1.04
+    },
+    {
+      "train_rows": 1600,
+      "test_rows": 448,
+      "icl_fp32_ms": 1339.62,
+      "icl_bit_avx2_ms": 1219.46,
+      "icl_speedup": 1.1,
+      "full_fp32_ms": 2812.01,
+      "full_bit_avx2_ms": 2776.11,
+      "full_speedup": 1.01
+    }
+  ]
+}
